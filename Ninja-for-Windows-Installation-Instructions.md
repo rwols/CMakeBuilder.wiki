@@ -1,0 +1,1 @@
+Go to the [releases page](http://github.com/ninja-build/ninja/releases) of the Ninja build tool, and download a suitable binary for Windows. Place ninja.exe in a suitable spot. For example, `C:\Ninja`. Now make sure that CMake can find `ninja.exe` by adding `C:\Ninja` to your `%PATH%`.
