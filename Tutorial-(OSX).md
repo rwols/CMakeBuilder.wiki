@@ -1,5 +1,3 @@
-# Tutorial (OSX)
-
 This tutorial will go through the basics of using CMakeBuilder in your day-to-day programming on OSX. I assume you're using Sublime Text 3, not Sublime Text 2. Open the Terminal app, and do
 ``` bash
 $ cd Documents
